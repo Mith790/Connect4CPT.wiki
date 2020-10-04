@@ -12,7 +12,7 @@ PART D – Key Features
 The program has an optional game over screen which can be accessed by clicking the “End Game” button. This screen displays who the winner of the previous game was as well as all the high scores made with the twelve different characters of the game. The program also offer the choice to play against an easy levelled AI.
 
 PART E – Screen Captures
-![Picture of opening screen with the main menu](https://user-images.githubusercontent.com/51731806/95019654-9dc60b00-0634-11eb-9bd5-c4217991120f.png)
+![Picture of opening screen with the main menu](https://user-images.githubusercontent.com/51731806/95019837-a2d78a00-0635-11eb-8355-f74ad984d225.png)
 The opening screen with the main menu
 
 ![Picture of “Help Screen” (after clicking the controls button)](https://user-images.githubusercontent.com/51731806/95019768-42484d00-0635-11eb-87e7-ef2b42d6d54e.png)
