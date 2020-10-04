@@ -26,3 +26,9 @@ First Player Selection Screen
 
 ![Picture of Second Player Selection Screen](https://user-images.githubusercontent.com/51731806/95020112-25147e00-0637-11eb-85f1-e5a849e2d00c.png)
 Second Player Selection Screen
+
+![Picture of Main Game Screen](https://user-images.githubusercontent.com/51731806/95020148-77559f00-0637-11eb-979f-2f3def9c4148.png)
+Main Game Screen
+
+![Picture of Game Over Screen](https://user-images.githubusercontent.com/51731806/95020172-9fdd9900-0637-11eb-9cab-e5d16fbebb82.png)
+Game Over Screen
