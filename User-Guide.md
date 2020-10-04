@@ -15,20 +15,26 @@ PART E – Screen Captures
 ![Picture of opening screen with the main menu](https://user-images.githubusercontent.com/51731806/95019837-a2d78a00-0635-11eb-8355-f74ad984d225.png)
 The opening screen with the main menu
 
+
 ![Picture of “Help Screen” (after clicking the controls button)](https://user-images.githubusercontent.com/51731806/95019892-f9dd5f00-0635-11eb-97e0-e821e47b68a8.png)
 The “Help Screen” (after clicking the controls button)
+
 
 ![Picture of “Credits Screen”](https://user-images.githubusercontent.com/51731806/95019998-9869c000-0636-11eb-8cb2-60a3d6c26dae.png)
 The “Credits Screen”
 
+
 ![Picture of First Player Selection Screen](https://user-images.githubusercontent.com/51731806/95020066-e7175a00-0636-11eb-84ce-5469a5f43f21.png)
 First Player Selection Screen
+
 
 ![Picture of Second Player Selection Screen](https://user-images.githubusercontent.com/51731806/95020112-25147e00-0637-11eb-85f1-e5a849e2d00c.png)
 Second Player Selection Screen
 
+
 ![Picture of Main Game Screen](https://user-images.githubusercontent.com/51731806/95020148-77559f00-0637-11eb-979f-2f3def9c4148.png)
 Main Game Screen
+
 
 ![Picture of Game Over Screen](https://user-images.githubusercontent.com/51731806/95020172-9fdd9900-0637-11eb-9cab-e5d16fbebb82.png)
 Game Over Screen
