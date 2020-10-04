@@ -24,3 +24,5 @@ The “Credits Screen”
 ![Picture of First Player Selection Screen](https://user-images.githubusercontent.com/51731806/95020066-e7175a00-0636-11eb-84ce-5469a5f43f21.png)
 First Player Selection Screen
 
+![Picture of Second Player Selection Screen](https://user-images.githubusercontent.com/51731806/95020112-25147e00-0637-11eb-85f1-e5a849e2d00c.png)
+Second Player Selection Screen
