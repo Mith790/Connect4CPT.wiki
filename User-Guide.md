@@ -13,4 +13,5 @@ The program has an optional game over screen which can be accessed by clicking t
 
 PART E – Screen Captures
 ![Picture of opening screen with the main menu](https://user-images.githubusercontent.com/51731806/95019654-9dc60b00-0634-11eb-9bd5-c4217991120f.png)
+The opening screen with the main menu
 
