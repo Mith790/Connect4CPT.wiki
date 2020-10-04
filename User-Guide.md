@@ -17,3 +17,6 @@ The opening screen with the main menu
 
 ![Picture of “Help Screen” (after clicking the controls button)](https://user-images.githubusercontent.com/51731806/95019892-f9dd5f00-0635-11eb-97e0-e821e47b68a8.png)
 The “Help Screen” (after clicking the controls button)
+
+![Picture of “Credits Screen”](https://user-images.githubusercontent.com/51731806/95019998-9869c000-0636-11eb-8cb2-60a3d6c26dae.png)
+The “Credits Screen”
