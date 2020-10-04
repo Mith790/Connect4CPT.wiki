@@ -20,3 +20,7 @@ The “Help Screen” (after clicking the controls button)
 
 ![Picture of “Credits Screen”](https://user-images.githubusercontent.com/51731806/95019998-9869c000-0636-11eb-8cb2-60a3d6c26dae.png)
 The “Credits Screen”
+
+![Picture of First Player Selection Screen](https://user-images.githubusercontent.com/51731806/95020066-e7175a00-0636-11eb-84ce-5469a5f43f21.png)
+First Player Selection Screen
+
