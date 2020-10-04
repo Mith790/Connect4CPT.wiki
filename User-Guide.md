@@ -15,3 +15,5 @@ PART E – Screen Captures
 ![Picture of opening screen with the main menu](https://user-images.githubusercontent.com/51731806/95019654-9dc60b00-0634-11eb-9bd5-c4217991120f.png)
 The opening screen with the main menu
 
+![Picture of “Help Screen” (after clicking the controls button)](https://user-images.githubusercontent.com/51731806/95019768-42484d00-0635-11eb-87e7-ef2b42d6d54e.png)
+The “Help Screen” (after clicking the controls button)
