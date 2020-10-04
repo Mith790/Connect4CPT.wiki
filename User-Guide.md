@@ -10,3 +10,6 @@ After that, you will reach the main screen for the game. To place a token, simpl
 
 PART D – Key Features
 The program has an optional game over screen which can be accessed by clicking the “End Game” button. This screen displays who the winner of the previous game was as well as all the high scores made with the twelve different characters of the game. The program also offer the choice to play against an easy levelled AI.
+
+PART E – Screen Captures
+![Picture of opening screen with main menu](https://imgur.com/a/pz9vVpo)
